@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Snake Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="headerContainer">
+		<h1>🐍 Snake Game</h1>
+		<p id="score">Score: 0</p>
+	</div>
+
+	<div id="gameContainer">
+		<canvas id="gameCanvas" width="400" height="400"></canvas>
+		<div id="leaderboardContainer">
+			<h2>Leaderboard</h2>
+			<input type="text" id="playerName" placeholder="Enter name">
+			<ul id="leaderboard"></ul>
+		</div>
+	</div>
+
+
+	<div id="controls">
+		<button id="playBtn">Play</button>
+		<button id="pauseBtn" disabled>Pause</button>
+		<button id="resumeBtn" disabled>Resume</button>
+		<button id="restartBtn" style="display: none;">Restart</button>
+		<button id="resetBtn">Reset Scores</button>
+	</div>
+
+	<!-- Entry point JS (imports snake.js, food.js, controls.js) -->
+	<script type="module" src="main.js"></script>
+</body>
+</html>

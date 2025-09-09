@@ -1,0 +1,131 @@
+/* --- Body & Global --- */
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;  /* stack header and game area vertically */
+    align-items: center;     /* center everything horizontally */
+}
+
+/* --- Header & Score --- */
+#headerContainer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+h1 {
+    color: #00ff00;
+    margin: 0;
+}
+
+#score {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* --- Game Container --- */
+#gameContainer {
+    display: flex;
+    justify-content: center;   /* horizontally center canvas and leaderboard */
+    align-items: flex-start;
+    gap: 50px;                 /* space between canvas and leaderboard */
+    background-color: #111;    /* dark background for contrast */
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* --- Canvas --- */
+#gameCanvas {
+    background-color: black;
+    border: 2px solid #555;
+    display: block;
+    box-shadow: 0px 0px 10px #00ff00;
+}
+
+/* --- Leaderboard --- */
+#leaderboardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 220px;
+}
+
+#leaderboardContainer h2 {
+    margin-top: 0;
+    color: #ff4444;
+    text-align: center;
+    width: 100%;
+}
+
+#leaderboardContainer input#playerName {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    background-color: #222;
+    color: #fff;
+}
+
+#leaderboard {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+#leaderboard li {
+    background: #222;
+    margin: 5px auto;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* --- Controls --- */
+#controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+#controls button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #222;
+    color: #fff;
+    transition: all 0.2s ease;
+}
+
+#controls button:hover:not(:disabled) {
+    background-color: #00ff00;
+    color: #000;
+    border-color: #00ff00;
+}
+
+#controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* --- Optional: responsive for small screens --- */
+@media (max-width: 600px) {
+    #gameContainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    #leaderboardContainer {
+        width: 80%;
+    }
+}
